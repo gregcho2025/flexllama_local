@@ -1,0 +1,29 @@
+{
+  "auto_start_runners": true,
+  "api": {"host": "0.0.0.0", "port": 8090, "health_endpoint": "/health"},
+  "runner1": {
+    "type": "llama-server",
+    "path": "D:/AI/llama-server.exe",
+    "host": "127.0.0.1",
+    "port": 8085,
+    "inherit_env": true,
+    "env": {},
+    "extra_args": [],
+    "auto_unload_timeout_seconds": 300
+  },
+  "models": [
+    {
+      "runner": "runner1",
+      "model": "D:/AI/models/your-model.gguf",
+      "model_alias": "your-model",
+      "n_ctx": 4096,
+      "n_batch": 512,
+      "n_threads": 4,
+      "offload_kqv": true,
+      "flash_attn": "on",
+      "use_mlock": true,
+      "n_gpu_layers": 0,
+      "args": ""
+    }
+  ]
+}

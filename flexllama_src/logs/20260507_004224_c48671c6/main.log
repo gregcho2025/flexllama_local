@@ -1,0 +1,28 @@
+2026-05-07 00:42:24,595 - main - INFO - main.py:128 - Session ID: 20260507_004224_c48671c6
+2026-05-07 00:42:24,595 - main - INFO - main.py:129 - Session log directory: logs\20260507_004224_c48671c6
+2026-05-07 00:42:24,595 - main - INFO - main.py:130 - Logging initialized - Console: 20, Main log: logs\20260507_004224_c48671c6\main.log
+2026-05-07 00:42:24,595 - main - INFO - main.py:133 - Error log: logs\20260507_004224_c48671c6\errors.log
+2026-05-07 00:42:24,595 - main - INFO - main.py:206 - Loading configuration from C:\Users\Greg\flexllama\config.json
+2026-05-07 00:42:24,595 - backend.config - INFO - config.py:39 - Loading configuration from C:\Users\Greg\flexllama\config.json
+2026-05-07 00:42:24,596 - backend.config - INFO - config.py:107 - Configuration validation successful
+2026-05-07 00:42:24,596 - main - INFO - main.py:186 - Session info saved to: logs\20260507_004224_c48671c6\session_info.json
+2026-05-07 00:42:24,596 - main - INFO - main.py:213 - Creating runner manager
+2026-05-07 00:42:24,597 - main - INFO - main.py:217 - Creating API server
+2026-05-07 00:42:24,602 - backend.api - INFO - api.py:121 - Serving static files from: C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\site-packages\frontend
+2026-05-07 00:42:24,603 - main - INFO - main.py:236 - Running on Windows, using Windows-specific signal handling
+2026-05-07 00:42:24,603 - backend.api - INFO - api.py:134 - Starting API server on 0.0.0.0:8090
+2026-05-07 00:42:24,603 - backend.api - INFO - api.py:135 - Keepalive timeout set to 3600 seconds
+2026-05-07 00:42:24,604 - backend.runner - INFO - runner.py:988 - Starting auto-unload watchdog
+2026-05-07 00:42:24,604 - backend.api - INFO - api.py:147 - API server started successfully
+2026-05-07 00:42:24,604 - main - INFO - main.py:260 - API server running at http://0.0.0.0:8090
+2026-05-07 00:42:24,604 - main - INFO - main.py:263 - Checking for auto-start configuration...
+2026-05-07 00:42:24,604 - backend.runner - INFO - runner.py:957 - Auto-starting default runners...
+2026-05-07 00:42:24,604 - backend.runner - INFO - runner.py:964 - Auto-starting runner runner1 with model your-model
+2026-05-07 00:42:24,604 - backend.runner - INFO - runner.py:292 - Starting runner runner1 with model your-model
+2026-05-07 00:42:24,604 - backend.runner - INFO - runner.py:293 - Command: D:/AI/llama-server.exe --model D:/AI/models/your-model.gguf --host 127.0.0.1 --port 8085 --alias your-model --ctx-size 4096 --batch-size 512 --threads 4 --flash-attn on --mlock --n-gpu-layers 0
+2026-05-07 00:42:24,604 - backend.runner - INFO - runner.py:294 - Log file: logs\20260507_004224_c48671c6\runner1.log
+2026-05-07 00:42:24,606 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:42:24,606 - backend.runner - ERROR - runner.py:971 - Failed to auto-start runner runner1
+2026-05-07 00:42:24,606 - backend.runner - INFO - runner.py:981 - No runners were auto-started (no models assigned)
+2026-05-07 00:42:24,606 - main - INFO - main.py:266 - Press Ctrl+C to stop
+2026-05-07 00:44:37,377 - aiohttp.access - INFO - web_log.py:232 - 127.0.0.1 [07/May/2026:00:44:37 +0800] "GET /v1/models HTTP/1.1" 200 272 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-TW) WindowsPowerShell/5.1.26100.8115"

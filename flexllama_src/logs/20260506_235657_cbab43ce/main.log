@@ -1,0 +1,30 @@
+2026-05-06 23:56:57,535 - main - INFO - main.py:128 - Session ID: 20260506_235657_cbab43ce
+2026-05-06 23:56:57,535 - main - INFO - main.py:129 - Session log directory: logs\20260506_235657_cbab43ce
+2026-05-06 23:56:57,535 - main - INFO - main.py:130 - Logging initialized - Console: 20, Main log: logs\20260506_235657_cbab43ce\main.log
+2026-05-06 23:56:57,535 - main - INFO - main.py:133 - Error log: logs\20260506_235657_cbab43ce\errors.log
+2026-05-06 23:56:57,535 - main - INFO - main.py:206 - Loading configuration from C:\Users\Greg\flexllama\config.json
+2026-05-06 23:56:57,535 - backend.config - INFO - config.py:39 - Loading configuration from C:\Users\Greg\flexllama\config.json
+2026-05-06 23:56:57,535 - backend.config - ERROR - config.py:51 - Failed to parse configuration file: Expecting value: line 1 column 1 (char 0)
+2026-05-06 23:56:57,536 - main - ERROR - main.py:272 - An unexpected error occurred: Expecting value: line 1 column 1 (char 0)
+Traceback (most recent call last):
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\site-packages\main.py", line 207, in main
+    config_manager = ConfigManager(args.config)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\site-packages\backend\config.py", line 26, in __init__
+    self.config = self._load_config()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\site-packages\backend\config.py", line 46, in _load_config
+    config = json.load(f)
+             ^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\json\__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

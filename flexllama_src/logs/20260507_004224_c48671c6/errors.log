@@ -1,0 +1,2 @@
+2026-05-07 00:42:24,606 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:42:24,606 - backend.runner - ERROR - runner.py:971 - Failed to auto-start runner runner1

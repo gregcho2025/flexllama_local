@@ -1,0 +1,12 @@
+{
+  "session_id": "20260506_235745_b1de9f3d",
+  "start_time": "2026-05-06T23:57:45.168339",
+  "config_file": "config.json",
+  "platform": "Windows",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "log_files": {
+    "main_log": "main.log",
+    "error_log": "errors.log",
+    "runner_logs": "Runner logs (<runner_name>.log) are created when runners start successfully"
+  }
+}

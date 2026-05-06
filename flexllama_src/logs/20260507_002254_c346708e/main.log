@@ -1,0 +1,16 @@
+2026-05-07 00:22:54,982 - main - INFO - main.py:128 - Session ID: 20260507_002254_c346708e
+2026-05-07 00:22:54,983 - main - INFO - main.py:129 - Session log directory: logs\20260507_002254_c346708e
+2026-05-07 00:22:54,983 - main - INFO - main.py:130 - Logging initialized - Console: 20, Main log: logs\20260507_002254_c346708e\main.log
+2026-05-07 00:22:54,983 - main - INFO - main.py:133 - Error log: logs\20260507_002254_c346708e\errors.log
+2026-05-07 00:22:54,983 - main - INFO - main.py:206 - Loading configuration from C:\Users\Greg\flexllama\config.json
+2026-05-07 00:22:54,983 - backend.config - INFO - config.py:39 - Loading configuration from C:\Users\Greg\flexllama\config.json
+2026-05-07 00:22:54,984 - backend.config - INFO - config.py:107 - Configuration validation successful
+2026-05-07 00:22:54,984 - main - INFO - main.py:186 - Session info saved to: logs\20260507_002254_c346708e\session_info.json
+2026-05-07 00:22:54,984 - main - INFO - main.py:213 - Creating runner manager
+2026-05-07 00:22:54,985 - main - INFO - main.py:217 - Creating API server
+2026-05-07 00:22:54,989 - backend.api - INFO - api.py:121 - Serving static files from: C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\site-packages\frontend
+2026-05-07 00:22:54,990 - main - INFO - main.py:236 - Running on Windows, using Windows-specific signal handling
+2026-05-07 00:22:54,990 - backend.api - INFO - api.py:134 - Starting API server on 0.0.0.0:8080
+2026-05-07 00:22:54,990 - backend.api - INFO - api.py:135 - Keepalive timeout set to 3600 seconds
+2026-05-07 00:22:54,991 - backend.api - ERROR - api.py:151 - Failed to start API server: [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8080): 一次只能用一個通訊端位址 (通訊協定/網路位址/連接埠)。
+2026-05-07 00:22:54,991 - main - ERROR - main.py:257 - Failed to start API server

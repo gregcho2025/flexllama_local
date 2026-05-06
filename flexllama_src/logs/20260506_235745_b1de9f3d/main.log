@@ -1,0 +1,67 @@
+2026-05-06 23:57:45,166 - main - INFO - main.py:128 - Session ID: 20260506_235745_b1de9f3d
+2026-05-06 23:57:45,167 - main - INFO - main.py:129 - Session log directory: logs\20260506_235745_b1de9f3d
+2026-05-06 23:57:45,167 - main - INFO - main.py:130 - Logging initialized - Console: 20, Main log: logs\20260506_235745_b1de9f3d\main.log
+2026-05-06 23:57:45,167 - main - INFO - main.py:133 - Error log: logs\20260506_235745_b1de9f3d\errors.log
+2026-05-06 23:57:45,167 - main - INFO - main.py:206 - Loading configuration from config.json
+2026-05-06 23:57:45,167 - backend.config - INFO - config.py:39 - Loading configuration from config.json
+2026-05-06 23:57:45,168 - backend.config - INFO - config.py:107 - Configuration validation successful
+2026-05-06 23:57:45,168 - main - INFO - main.py:186 - Session info saved to: logs\20260506_235745_b1de9f3d\session_info.json
+2026-05-06 23:57:45,168 - main - INFO - main.py:213 - Creating runner manager
+2026-05-06 23:57:45,169 - main - INFO - main.py:217 - Creating API server
+2026-05-06 23:57:45,172 - backend.api - INFO - api.py:121 - Serving static files from: C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\site-packages\frontend
+2026-05-06 23:57:45,174 - main - INFO - main.py:236 - Running on Windows, using Windows-specific signal handling
+2026-05-06 23:57:45,174 - backend.api - INFO - api.py:134 - Starting API server on 0.0.0.0:8080
+2026-05-06 23:57:45,174 - backend.api - INFO - api.py:135 - Keepalive timeout set to 3600 seconds
+2026-05-06 23:57:45,175 - backend.runner - INFO - runner.py:988 - Starting auto-unload watchdog
+2026-05-06 23:57:45,175 - backend.api - INFO - api.py:147 - API server started successfully
+2026-05-06 23:57:45,175 - main - INFO - main.py:260 - API server running at http://0.0.0.0:8080
+2026-05-06 23:57:45,175 - main - INFO - main.py:263 - Checking for auto-start configuration...
+2026-05-06 23:57:45,175 - backend.runner - INFO - runner.py:957 - Auto-starting default runners...
+2026-05-06 23:57:45,175 - backend.runner - INFO - runner.py:964 - Auto-starting runner runner1 with model your-model
+2026-05-06 23:57:45,176 - backend.runner - INFO - runner.py:292 - Starting runner runner1 with model your-model
+2026-05-06 23:57:45,176 - backend.runner - INFO - runner.py:293 - Command: D:/AI/llama-server.exe --model D:/AI/models/your-model.gguf --host 127.0.0.1 --port 8085 --alias your-model --ctx-size 4096 --batch-size 512 --threads 4 --flash-attn on --mlock --n-gpu-layers 0
+2026-05-06 23:57:45,176 - backend.runner - INFO - runner.py:294 - Log file: logs\20260506_235745_b1de9f3d\runner1.log
+2026-05-06 23:57:45,178 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-06 23:57:45,179 - backend.runner - ERROR - runner.py:971 - Failed to auto-start runner runner1
+2026-05-06 23:57:45,179 - backend.runner - INFO - runner.py:981 - No runners were auto-started (no models assigned)
+2026-05-06 23:57:45,179 - main - INFO - main.py:266 - Press Ctrl+C to stop
+2026-05-07 00:07:58,402 - aiohttp.access - INFO - web_log.py:232 - 127.0.0.1 [07/May/2026:00:07:58 +0800] "GET /v1/models HTTP/1.1" 200 272 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-TW) WindowsPowerShell/5.1.26100.8115"
+2026-05-07 00:08:05,135 - aiohttp.access - INFO - web_log.py:232 - 127.0.0.1 [07/May/2026:00:08:05 +0800] "GET /v1/models HTTP/1.1" 200 272 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-TW) WindowsPowerShell/5.1.26100.8115"
+2026-05-07 00:08:14,137 - backend.runner - INFO - runner.py:1264 - Starting runner for model your-model
+2026-05-07 00:08:14,138 - backend.runner - INFO - runner.py:292 - Starting runner runner1 with model your-model
+2026-05-07 00:08:14,138 - backend.runner - INFO - runner.py:293 - Command: D:/AI/llama-server.exe --model D:/AI/models/your-model.gguf --host 127.0.0.1 --port 8085 --alias your-model --ctx-size 4096 --batch-size 512 --threads 4 --flash-attn on --mlock --n-gpu-layers 0
+2026-05-07 00:08:14,138 - backend.runner - INFO - runner.py:294 - Log file: logs\20260506_235745_b1de9f3d\runner1.log
+2026-05-07 00:08:14,139 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:08:14,139 - backend.runner - INFO - runner.py:1244 - Retrying model readiness check for your-model (attempt 2/6) after 2s delay
+2026-05-07 00:08:16,152 - backend.runner - INFO - runner.py:1264 - Starting runner for model your-model
+2026-05-07 00:08:16,153 - backend.runner - INFO - runner.py:292 - Starting runner runner1 with model your-model
+2026-05-07 00:08:16,153 - backend.runner - INFO - runner.py:293 - Command: D:/AI/llama-server.exe --model D:/AI/models/your-model.gguf --host 127.0.0.1 --port 8085 --alias your-model --ctx-size 4096 --batch-size 512 --threads 4 --flash-attn on --mlock --n-gpu-layers 0
+2026-05-07 00:08:16,153 - backend.runner - INFO - runner.py:294 - Log file: logs\20260506_235745_b1de9f3d\runner1.log
+2026-05-07 00:08:16,154 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:08:16,154 - backend.runner - INFO - runner.py:1244 - Retrying model readiness check for your-model (attempt 3/6) after 4s delay
+2026-05-07 00:08:20,164 - backend.runner - INFO - runner.py:1264 - Starting runner for model your-model
+2026-05-07 00:08:20,164 - backend.runner - INFO - runner.py:292 - Starting runner runner1 with model your-model
+2026-05-07 00:08:20,164 - backend.runner - INFO - runner.py:293 - Command: D:/AI/llama-server.exe --model D:/AI/models/your-model.gguf --host 127.0.0.1 --port 8085 --alias your-model --ctx-size 4096 --batch-size 512 --threads 4 --flash-attn on --mlock --n-gpu-layers 0
+2026-05-07 00:08:20,164 - backend.runner - INFO - runner.py:294 - Log file: logs\20260506_235745_b1de9f3d\runner1.log
+2026-05-07 00:08:20,165 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:08:20,165 - backend.runner - INFO - runner.py:1244 - Retrying model readiness check for your-model (attempt 4/6) after 8s delay
+2026-05-07 00:08:28,174 - backend.runner - INFO - runner.py:1264 - Starting runner for model your-model
+2026-05-07 00:08:28,174 - backend.runner - INFO - runner.py:292 - Starting runner runner1 with model your-model
+2026-05-07 00:08:28,174 - backend.runner - INFO - runner.py:293 - Command: D:/AI/llama-server.exe --model D:/AI/models/your-model.gguf --host 127.0.0.1 --port 8085 --alias your-model --ctx-size 4096 --batch-size 512 --threads 4 --flash-attn on --mlock --n-gpu-layers 0
+2026-05-07 00:08:28,174 - backend.runner - INFO - runner.py:294 - Log file: logs\20260506_235745_b1de9f3d\runner1.log
+2026-05-07 00:08:28,176 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:08:28,176 - backend.runner - INFO - runner.py:1244 - Retrying model readiness check for your-model (attempt 5/6) after 16s delay
+2026-05-07 00:08:44,198 - backend.runner - INFO - runner.py:1264 - Starting runner for model your-model
+2026-05-07 00:08:44,198 - backend.runner - INFO - runner.py:292 - Starting runner runner1 with model your-model
+2026-05-07 00:08:44,199 - backend.runner - INFO - runner.py:293 - Command: D:/AI/llama-server.exe --model D:/AI/models/your-model.gguf --host 127.0.0.1 --port 8085 --alias your-model --ctx-size 4096 --batch-size 512 --threads 4 --flash-attn on --mlock --n-gpu-layers 0
+2026-05-07 00:08:44,199 - backend.runner - INFO - runner.py:294 - Log file: logs\20260506_235745_b1de9f3d\runner1.log
+2026-05-07 00:08:44,200 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:08:44,200 - backend.runner - INFO - runner.py:1244 - Retrying model readiness check for your-model (attempt 6/6) after 30s delay
+2026-05-07 00:09:14,213 - backend.runner - INFO - runner.py:1264 - Starting runner for model your-model
+2026-05-07 00:09:14,214 - backend.runner - INFO - runner.py:292 - Starting runner runner1 with model your-model
+2026-05-07 00:09:14,214 - backend.runner - INFO - runner.py:293 - Command: D:/AI/llama-server.exe --model D:/AI/models/your-model.gguf --host 127.0.0.1 --port 8085 --alias your-model --ctx-size 4096 --batch-size 512 --threads 4 --flash-attn on --mlock --n-gpu-layers 0
+2026-05-07 00:09:14,214 - backend.runner - INFO - runner.py:294 - Log file: logs\20260506_235745_b1de9f3d\runner1.log
+2026-05-07 00:09:14,214 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:09:14,214 - backend.runner - ERROR - runner.py:1254 - Model readiness check for your-model failed after 6 attempts. Last error: Failed to start model: your-model
+2026-05-07 00:09:14,214 - backend.api - ERROR - api.py:953 - Model your-model not ready: Failed to start model: your-model
+2026-05-07 00:09:14,216 - aiohttp.access - INFO - web_log.py:232 - 127.0.0.1 [07/May/2026:00:08:14 +0800] "POST /v1/chat/completions HTTP/1.1" 503 280 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-TW) WindowsPowerShell/5.1.26100.8115"

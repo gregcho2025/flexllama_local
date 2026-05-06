@@ -1,0 +1,12 @@
+{
+  "session_id": "20260507_001653_c87245f3",
+  "start_time": "2026-05-07T00:16:53.780199",
+  "config_file": "C:\\Users\\Greg\\flexllama\\config.json",
+  "platform": "Windows",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "log_files": {
+    "main_log": "main.log",
+    "error_log": "errors.log",
+    "runner_logs": "Runner logs (<runner_name>.log) are created when runners start successfully"
+  }
+}

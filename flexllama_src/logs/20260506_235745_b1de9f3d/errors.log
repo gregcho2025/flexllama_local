@@ -1,0 +1,10 @@
+2026-05-06 23:57:45,178 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-06 23:57:45,179 - backend.runner - ERROR - runner.py:971 - Failed to auto-start runner runner1
+2026-05-07 00:08:14,139 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:08:16,154 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:08:20,165 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:08:28,176 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:08:44,200 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:09:14,214 - backend.runner - ERROR - runner.py:323 - Failed to create subprocess for runner runner1: [WinError 2] 系統找不到指定的檔案。
+2026-05-07 00:09:14,214 - backend.runner - ERROR - runner.py:1254 - Model readiness check for your-model failed after 6 attempts. Last error: Failed to start model: your-model
+2026-05-07 00:09:14,214 - backend.api - ERROR - api.py:953 - Model your-model not ready: Failed to start model: your-model

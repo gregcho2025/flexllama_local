@@ -1,0 +1,31 @@
+2026-05-06 23:55:54,979 - main - INFO - main.py:128 - Session ID: 20260506_235554_9f11769f
+2026-05-06 23:55:54,979 - main - INFO - main.py:129 - Session log directory: logs\20260506_235554_9f11769f
+2026-05-06 23:55:54,979 - main - INFO - main.py:130 - Logging initialized - Console: 20, Main log: logs\20260506_235554_9f11769f\main.log
+2026-05-06 23:55:54,979 - main - INFO - main.py:133 - Error log: logs\20260506_235554_9f11769f\errors.log
+2026-05-06 23:55:54,979 - main - INFO - main.py:206 - Loading configuration from config.json
+2026-05-06 23:55:54,979 - backend.config - INFO - config.py:39 - Loading configuration from config.json
+2026-05-06 23:55:54,980 - backend.config - ERROR - config.py:51 - Failed to parse configuration file: Invalid \escape: line 35 column 25 (char 850)
+2026-05-06 23:55:54,980 - main - ERROR - main.py:272 - An unexpected error occurred: Invalid \escape: line 35 column 25 (char 850)
+Traceback (most recent call last):
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\site-packages\main.py", line 207, in main
+    config_manager = ConfigManager(args.config)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\site-packages\backend\config.py", line 26, in __init__
+    self.config = self._load_config()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\site-packages\backend\config.py", line 46, in _load_config
+    config = json.load(f)
+             ^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\json\__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Greg\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Invalid \escape: line 35 column 25 (char 850)
